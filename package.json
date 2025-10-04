@@ -1,0 +1,30 @@
+{
+  "name": "admin-dashboard",
+  "version": "1.0.0",
+  "description": "Admin Dashboard with Project Management System - Full Stack Application",
+  "main": "index.js",
+  "scripts": {
+    "install-all": "npm install && cd backend && npm install && cd ../frontend && npm install",
+    "backend": "cd backend && npm run dev",
+    "frontend": "cd frontend && npm start",
+    "dev": "concurrently \"npm run backend\" \"npm run frontend\"",
+    "build": "cd frontend && npm run build",
+    "setup": "cd backend && npm run setup",
+    "start": "cd backend && npm start"
+  },
+  "dependencies": {
+    "express": "^4.18.2",
+    "mongoose": "^7.5.0",
+    "bcryptjs": "^2.4.3",
+    "jsonwebtoken": "^9.0.2",
+    "cors": "^2.8.5",
+    "dotenv": "^16.3.1",
+    "express-validator": "^7.0.1"
+  },
+  "devDependencies": {
+    "concurrently": "^8.2.0"
+  },
+  "keywords": ["mern", "dashboard", "admin", "project-management", "fullstack"],
+  "author": "Your Name",
+  "license": "MIT"
+}
